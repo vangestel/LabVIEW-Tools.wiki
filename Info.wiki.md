@@ -20,7 +20,7 @@ Coherent documentation is virtually non-existent at this point. Some APIs are do
 
 ### Dependencies
 Several vi's use the extended system ui controls, available [here](http://sine.ni.com/nips/cds/view/p/lang/en/nid/209118).
-Additional dependencies are listed at the module description.
+Additional dependencies are listed in the module description.
 
 ## Modules overview #
 ### ModuleCommunication # 
